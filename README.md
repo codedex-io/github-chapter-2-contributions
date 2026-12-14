@@ -2132,7 +2132,7 @@ Hey, my name is Leo! This was added on 20-09-2026!! 😎
 
 Hi, my name is redd! This was added on 21-09-2026 <3<3!!
 
-Hi, my name is *Nanda Kishor*! This was added on 22-09-2026 ☠️💀
+Hi, my name is _Nanda Kishor_! This was added on 22-09-2026 ☠️💀
 
 Hi , my name is ahmed ! this was added on 23-09-2026 ❤️
 
@@ -2168,7 +2168,7 @@ Hello, my name is Calata! This was added on 12/10/2026 ⚽
 
 Hi, my name is Wiktoria! This was added on 14.10.2026! 🌟
 
-Hi, my name is Damien! This was added on 15/10/2026  💻💖🫂
+Hi, my name is Damien! This was added on 15/10/2026 💻💖🫂
 
 Hello! My name is Alex! This was added on 16-10-2026 🚀
 
@@ -2206,7 +2206,7 @@ Hi, my name is Dukovec! This was added on 21-11-2026! :))
 
 Hi, my name is Aarya!! This was added on 11-21-2026! So excited to learn! ⭐😊
 
-Hi! ASIM was here ^_^! NOV 25th 2026 💖
+Hi! ASIM was here ^\_^! NOV 25th 2026 💖
 
 Hi, my name is Omphile! This was added on 26-11-2026 😊🤍
 
@@ -2217,3 +2217,5 @@ Hi, my name is Henry! This was added on 07-12-2026 🚀
 Hi, my name is Jake! This was added on 07-12-2026 🦖
 
 Hi, my name is Jaideep! This was added on 9-12-2026 😎
+
+Hi, my name is Rei! This was added on 14-12-2026 🥳😄🦆
