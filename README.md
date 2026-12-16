@@ -12,8 +12,6 @@ Hi! Ellie was here! 12/21/2023 🧸
 
 <!--  Ellie is the first entry 🥳  -->
 
-Hi, my name is Samuel! This was added on 15/12/2026 👍💻📚
-
 Hi! Sebastian here. This was added on 16 March 2024. 💛
 
 Hi! Thien was here ^\_^! Mar 16th 2024 💖
@@ -2219,3 +2217,5 @@ Hi, my name is Henry! This was added on 07-12-2026 🚀
 Hi, my name is Jake! This was added on 07-12-2026 🦖
 
 Hi, my name is Jaideep! This was added on 9-12-2026 😎
+
+Hi, my name is Samuel! This was added on 15/12/2026 👍💻📚
